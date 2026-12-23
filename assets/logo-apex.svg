@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Apex Global Protection Logo">
+  <defs>
+    <linearGradient id="apexGold" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0D896"/>
+      <stop offset="48%" stop-color="#C8A24D"/>
+      <stop offset="100%" stop-color="#9A762A"/>
+    </linearGradient>
+    <linearGradient id="apexShieldBg" x1="32" y1="4" x2="32" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132946"/>
+      <stop offset="100%" stop-color="#07111F"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Shield -->
+  <path d="M32 4L55 12.5V30.5C55 44.5 45.2 54.4 32 60C18.8 54.4 9 44.5 9 30.5V12.5L32 4Z"
+        fill="url(#apexShieldBg)" stroke="url(#apexGold)" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Inner hairline frame -->
+  <path d="M32 9.2L50 15.8V30.1C50 41.2 42.3 49.4 32 54.2C21.7 49.4 14 41.2 14 30.1V15.8L32 9.2Z"
+        stroke="url(#apexGold)" stroke-width="0.9" stroke-opacity="0.45" stroke-linejoin="round"/>
+  <!-- Apex Peak / A Chevron -->
+  <path d="M32 16L45 43H38.6L32 28.4L25.4 43H19L32 16Z" fill="url(#apexGold)"/>
+  <!-- Horizon / Global crossbar -->
+  <path d="M23.5 38.2L32 34.4L40.5 38.2L32 41.2L23.5 38.2Z" fill="#0A192D"/>
+  <path d="M25.8 38.2L32 35.4L38.2 38.2L32 40.3L25.8 38.2Z" fill="url(#apexGold)" fill-opacity="0.9"/>
+</svg>
